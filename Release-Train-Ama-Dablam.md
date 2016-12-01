@@ -1,4 +1,4 @@
-This page describes the participating modules and their versions for Yaktor Release Train 1, corresponding to [Milestone 1](https://github.com/SciSpike/yaktor-issues/milestone/1).
+This page describes the participating modules and their versions for Yaktor Release Train Ama Dablam, corresponding to [Milestone 1](https://github.com/SciSpike/yaktor-issues/milestone/1).
 
 # Participating Modules
 * [`yaktor-dsl-xtext`](https://github.com/SciSpike/yaktor-dsl-xtext) 1.0
